@@ -2,6 +2,8 @@
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/ga4-skills).**
 
+![GA4 Skills showcase: advanced Google Analytics 4 analysis workflows](assets/cover.png)
+
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 12 independent Google Analytics 4 (GA4) Agent Skills for practical analysis contracts and evidence-backed reporting, including exact metrics and dimensions, property/stream selection, traffic acquisition scope, UTM and channel drift, specific key-event rates, measurement changes, landing-page grain, revenue reconciliation, attribution, realtime freshness, Data API completeness and multi-property reporting.
