@@ -33,9 +33,9 @@ Return query plan per property, quota/budget ceiling, exact scope and metric con
 Operate read-only. Work from fictional/sanitized exports or an already authorized property and tool. Verify current tool schema, exact property/stream authorization, provider limits, policy and cost before a real read. Do not request or expose credentials, personal/user-level data, raw identifiers or hidden cohorts. Do not edit GA4 settings, tags, events, audiences, permissions, campaigns or exports. If an authorized read is unavailable, provide a query plan or analysis template and label assumptions; never claim a connection or result exists.
 
 ## Official references
-- [Accounts](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/accountSummaries/list)
-- [Run](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/runReport)
-- [Compat](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/checkCompatibility)
-- [Quota](https://developers.google.com/analytics/devguides/reporting/data/v1/quotas)
-- [Schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)
-- [Metadata](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData)
+- Google Analytics Admin API: accountSummaries.list method reference
+- Google Analytics Data API: properties.runReport method reference
+- Google Analytics Data API: properties.checkCompatibility method reference
+- Google Analytics Data API: quotas
+- Google Analytics Data API: API dimensions and metrics
+- Google Analytics Data API: ResponseMetaData reference

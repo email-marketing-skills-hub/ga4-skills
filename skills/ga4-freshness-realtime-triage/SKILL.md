@@ -33,7 +33,7 @@ Return timestamped incident status, data surface/window, metric and scope, known
 Operate read-only. Work from fictional/sanitized exports or an already authorized property and tool. Verify current tool schema, exact property/stream authorization, provider limits, policy and cost before a real read. Do not request or expose credentials, personal/user-level data, raw identifiers or hidden cohorts. Do not edit GA4 settings, tags, events, audiences, permissions, campaigns or exports. If an authorized read is unavailable, provide a query plan or analysis template and label assumptions; never claim a connection or result exists.
 
 ## Official references
-- [Fresh](https://support.google.com/analytics/answer/11198161)
-- [Realtime](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/runRealtimeReport)
-- [Quota](https://developers.google.com/analytics/devguides/reporting/data/v1/quotas)
-- [Model](https://support.google.com/analytics/answer/10710245)
+- Google Analytics Help: data freshness
+- Google Analytics Data API: properties.runRealtimeReport method reference
+- Google Analytics Data API: quotas
+- Google Analytics Help: attribution models

@@ -12,20 +12,13 @@ Created independently by Automations.app. These skills work with GA4 (Google Ana
 
 12 independent GA4 Agent Skills for practical analysis contracts and evidence-backed reporting, including exact metrics and dimensions, property/stream selection, traffic acquisition scope, UTM and channel drift, specific key-event rates, measurement changes, landing-page grain, revenue reconciliation, attribution, realtime freshness, Data API completeness and multi-property reporting.
 
-This is an advanced workflow companion to the broader [independent Google Analytics Skills by Automations.app](https://github.com/email-marketing-skills-hub/google-analytics-skills), not a duplicate beginner audit or a general search-console pack. Each skill answers a concrete decision, includes a worked fictional example and links to official Google documentation.
+This is an advanced workflow companion to the broader [independent Google Analytics Skills by Automations.app](https://github.com/email-marketing-skills-hub/google-analytics-skills), not a duplicate beginner audit or a general search-console pack. Each skill answers a concrete decision, includes a worked fictional example and cites relevant official Google documentation by topic for reference.
 
 Use an already authorized aggregate report, sanitized CSV or fictional fixture. These instruction-only skills work without a live connection. They do not implement an API connector, request credentials, edit property settings, publish tags, send events, build audiences, or change campaigns.
 
 ## Install
 
-Clone or download the repository. For Claude Code where supported:
-
-```bash
-git clone https://github.com/email-marketing-skills-hub/ga4-skills.git
-claude --plugin-dir ./ga4-skills
-```
-
-Try `/automations-ga4-skills:ga4-key-event-rate-contract`. Other [Agent Skills](https://agentskills.io/specification)-compatible clients can install individual folders in `skills/` using the host's instructions.
+When this plugin is available in the Claude Plugins directory, search for **GA4 Skills by Automations.app**, review the listing, and choose Add. Directory availability depends on Claude's review. For an organization-managed workspace, ask your administrator to make the approved plugin available. Other Agent Skills-compatible hosts can use their own documented installation interface. No download-and-run instructions or executable installation commands are required by these skills.
 
 ## Try it
 
@@ -60,16 +53,16 @@ See the [worked multi-property evidence fixture](examples/ga4-evidence-review.md
 
 ## Official Google documentation
 
-- [Schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)
-- [Reports](https://developers.google.com/analytics/devguides/reporting/data/v1/predefined-reports)
-- [Run](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/runReport)
-- [Compat](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/checkCompatibility)
-- [Accounts](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/accountSummaries/list)
-- [Scope](https://support.google.com/analytics/answer/11080067)
-- [Attribution](https://support.google.com/analytics/answer/10597962)
-- [Fresh](https://support.google.com/analytics/answer/11198161)
-- [Realtime](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/runRealtimeReport)
-- [Quality](https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations)
-- [Metadata](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData)
-- [Quota](https://developers.google.com/analytics/devguides/reporting/data/v1/quotas)
-- [Bqdiff](https://developers.google.com/analytics/blog/2023/bigquery-vs-ui)
+- Google Analytics Data API: API dimensions and metrics
+- Google Analytics Data API: predefined reports
+- Google Analytics Data API: properties.runReport method reference
+- Google Analytics Data API: properties.checkCompatibility method reference
+- Google Analytics Admin API: accountSummaries.list method reference
+- Google Analytics Help: traffic-source dimensions, scopes and attribution
+- Google Analytics Help: attribution settings and reporting
+- Google Analytics Help: data freshness
+- Google Analytics Data API: properties.runRealtimeReport method reference
+- Google Analytics Data API: reporting data expectations
+- Google Analytics Data API: ResponseMetaData reference
+- Google Analytics Data API: quotas
+- Google Analytics developer documentation: BigQuery export versus Analytics reporting interface
