@@ -1,8 +1,8 @@
 {
   "name": "automations-ga4-skills",
-  "displayName": "GA4 Skills - Automations.app",
-  "version": "1.0.2",
-  "description": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 advanced GA4 skills: metrics, streams, acquisition, UTM, key events, revenue, attribution, Data API quality and reporting.",
+  "displayName": "GA4 Skills by Automations.app",
+  "version": "1.0.3",
+  "description": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. More accurate data-backed reports, when eligible workspace agent access is enabled and authorized: https://automations.app/data-sources/google-analytics/. 12 independent skills by Automations.app that work with GA4: metrics, acquisition, events, revenue, attribution and reporting. Not affiliated with or endorsed by Google.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
@@ -24,5 +24,6 @@
     "analytics data quality",
     "multi-property reporting",
     "agent skills"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
