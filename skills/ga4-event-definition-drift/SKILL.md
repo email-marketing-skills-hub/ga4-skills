@@ -33,7 +33,7 @@ Return an event lineage table, change point evidence, severity, likely causes ra
 Operate read-only. Work from fictional/sanitized exports or an already authorized property and tool. Verify current tool schema, exact property/stream authorization, provider limits, policy and cost before a real read. Do not request or expose credentials, personal/user-level data, raw identifiers or hidden cohorts. Do not edit GA4 settings, tags, events, audiences, permissions, campaigns or exports. If an authorized read is unavailable, provide a query plan or analysis template and label assumptions; never claim a connection or result exists.
 
 ## Official references
-- [Schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)
-- [Advanced](https://developers.google.com/analytics/devguides/reporting/data/v1/advanced)
-- [Quality](https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations)
-- [Fresh](https://support.google.com/analytics/answer/11198161)
+- Google Analytics Data API: API dimensions and metrics
+- Google Analytics Data API: advanced report examples
+- Google Analytics Data API: reporting data expectations
+- Google Analytics Help: data freshness

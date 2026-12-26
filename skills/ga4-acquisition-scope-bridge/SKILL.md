@@ -33,7 +33,7 @@ Return three separately labeled mini-tables, each with question, metric, dimensi
 Operate read-only. Work from fictional/sanitized exports or an already authorized property and tool. Verify current tool schema, exact property/stream authorization, provider limits, policy and cost before a real read. Do not request or expose credentials, personal/user-level data, raw identifiers or hidden cohorts. Do not edit GA4 settings, tags, events, audiences, permissions, campaigns or exports. If an authorized read is unavailable, provide a query plan or analysis template and label assumptions; never claim a connection or result exists.
 
 ## Official references
-- [Scope](https://support.google.com/analytics/answer/11080067)
-- [Schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)
-- [Attribution](https://support.google.com/analytics/answer/10597962)
-- [Model](https://support.google.com/analytics/answer/10710245)
+- Google Analytics Help: traffic-source dimensions, scopes and attribution
+- Google Analytics Data API: API dimensions and metrics
+- Google Analytics Help: attribution settings and reporting
+- Google Analytics Help: attribution models

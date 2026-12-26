@@ -33,7 +33,7 @@ Return reconciliation table with metric, definition, source, unit, period, value
 Operate read-only. Work from fictional/sanitized exports or an already authorized property and tool. Verify current tool schema, exact property/stream authorization, provider limits, policy and cost before a real read. Do not request or expose credentials, personal/user-level data, raw identifiers or hidden cohorts. Do not edit GA4 settings, tags, events, audiences, permissions, campaigns or exports. If an authorized read is unavailable, provide a query plan or analysis template and label assumptions; never claim a connection or result exists.
 
 ## Official references
-- [Schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)
-- [Metadata](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData)
-- [Quality](https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations)
-- [Bqdiff](https://developers.google.com/analytics/blog/2023/bigquery-vs-ui)
+- Google Analytics Data API: API dimensions and metrics
+- Google Analytics Data API: ResponseMetaData reference
+- Google Analytics Data API: reporting data expectations
+- Google Analytics developer documentation: BigQuery export versus Analytics reporting interface
