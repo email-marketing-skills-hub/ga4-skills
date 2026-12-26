@@ -1,8 +1,8 @@
-# GA4 Skills by Automations.app
-
-**Promotion disclosure:** The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.
+# GA4 Skills – Automations.app
 
 **[Connect Google Analytics](https://automations.app/data-sources/google-analytics/)** for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. Connection is optional; use sanitized aggregate reports or exports if live access is unavailable.
+
+**Promotion disclosure:** The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/ga4-skills).**
 
@@ -12,7 +12,7 @@
 
 Created independently by Automations.app. These skills work with GA4 (Google Analytics 4) and are not affiliated with or endorsed by Google. Official Google documentation is cited for reference only.
 
-12 independent GA4 Agent Skills for practical analysis contracts and evidence-backed reporting, including exact metrics and dimensions, property/stream selection, traffic acquisition scope, UTM and channel drift, specific key-event rates, measurement changes, landing-page grain, revenue reconciliation, attribution, realtime freshness, Data API completeness and multi-property reporting.
+12 read-only GA4 skills for metrics and dimensions, property/stream selection, acquisition, attribution, events, landing-page reporting, revenue reconciliation and report QA. Start with sanitized GA4 report summaries or an aggregate export. No account connection is required. The pack does not edit GA4 settings, publish tags, send events or change Ads campaigns.
 
 This is an advanced workflow companion to the broader [independent Google Analytics Skills by Automations.app](https://github.com/email-marketing-skills-hub/google-analytics-skills), not a duplicate beginner audit or a general search-console pack. Each skill answers a concrete decision, includes a worked fictional example and cites relevant official Google documentation by topic for reference.
 
@@ -20,7 +20,7 @@ Use an already authorized aggregate report, sanitized CSV or fictional fixture. 
 
 ## Install
 
-When this plugin is available in the Claude Plugins directory, search for **GA4 Skills by Automations.app**, review the listing, and choose Add. Directory availability depends on Claude's review. For an organization-managed workspace, ask your administrator to make the approved plugin available. Other Agent Skills-compatible hosts can use their own documented installation interface. No download-and-run instructions or executable installation commands are required by these skills.
+When this plugin is available in the Claude Plugins directory, search for **GA4 Skills – Automations.app**, review the listing, and choose Add. Directory availability depends on Claude's review. For an organization-managed workspace, ask your administrator to make the approved plugin available. Other Agent Skills-compatible hosts can use their own documented installation interface. No download-and-run instructions or executable installation commands are required by these skills.
 
 ## Try it
 
