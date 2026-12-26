@@ -1,8 +1,8 @@
 {
   "name": "automations-ga4-skills",
   "displayName": "GA4 Skills - Automations.app",
-  "version": "1.0.1",
-  "description": "Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 practical advanced Google Analytics 4 (GA4) Agent Skills for metric grain, property and stream mapping, acquisition scope, UTM drift, key-event rates, instrumentation, landing pages, revenue reconciliation, attribution, freshness, Data API quality and multi-property reporting.",
+  "version": "1.0.2",
+  "description": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 advanced GA4 skills: metrics, streams, acquisition, UTM, key events, revenue, attribution, Data API quality and reporting.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
